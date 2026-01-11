@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Technologist | Digital & Social Strategy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.0/lucide.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A0A0A;
+            color: #FFFFFF;
+            scroll-behavior: smooth;
+        }
+
+        .glow-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 0 0 rgba(0, 255, 171, 0);
+        }
+
+        .glow-button:hover {
+            box-shadow: 0 0 20px rgba(0, 255, 171, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .stat-bar {
+            height: 8px;
+            background: #1A1A1A;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .stat-progress {
+            height: 100%;
+            background: #00FFAB;
+            width: 0%;
+            transition: width 1.5s ease-out;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-card py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-tighter">DATA<span class="text-[#00FFAB]">MARKETER</span></div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-gray-400">
+            <a href="#about" class="hover:text-[#00FFAB] transition">About</a>
+            <a href="#services" class="hover:text-[#00FFAB] transition">Services</a>
+            <a href="#portfolio" class="hover:text-[#00FFAB] transition">Portfolio</a>
+            <a href="#contact" class="hover:text-[#00FFAB] transition">Contact</a>
+        </div>
+        <a href="#contact" class="bg-[#00FFAB] text-black px-5 py-2 rounded-full text-xs font-bold uppercase tracking-tighter glow-button">Hire Me</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col justify-center items-center px-6 pt-20 text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 rounded-full border border-[#00FFAB]/30 text-[#00FFAB] text-xs font-semibold uppercase tracking-widest">
+            Predictive Marketing Specialist
+        </div>
+        <h1 class="text-5xl md:text-8xl font-extrabold tracking-tighter mb-6 leading-tight">
+            I turn <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00FFAB] to-blue-400">complex data</span><br>into viral growth.
+        </h1>
+        <p class="max-w-2xl text-gray-400 text-lg md:text-xl mb-10 leading-relaxed">
+            Combining Python analytics with creative social strategy to deliver 
+            measurable ROI and audience engagement.
+        </p>
+        <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-6">
+            <a href="#portfolio" class="bg-[#00FFAB] text-black px-8 py-4 rounded-xl font-bold transition glow-button">View Case Studies</a>
+            <a href="#services" class="border border-white/10 hover:bg-white/5 px-8 py-4 rounded-xl font-bold transition">My Process</a>
+        </div>
+    </section>
+
+    <!-- About / Skills Section -->
+    <section id="about" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Why Technical Marketing?</h2>
+                <p class="text-gray-400 mb-6 text-lg">
+                    In 2026, social media is no longer just about aesthetics—it's about algorithms and attribution. I leverage my background in <strong>Data Science</strong> to automate reporting, predict trends using <strong>Python</strong>, and optimize ad spend with surgical precision.
+                </p>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="text-sm font-semibold">Social Strategy & Content</span>
+                            <span class="text-sm text-[#00FFAB]">95%</span>
+                        </div>
+                        <div class="stat-bar"><div class="stat-progress" style="width: 95%;"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="text-sm font-semibold">Marketing Analytics (GA4/Meta)</span>
+                            <span class="text-sm text-[#00FFAB]">90%</span>
+                        </div>
+                        <div class="stat-bar"><div class="stat-progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="text-sm font-semibold">Python Automation & SQL</span>
+                            <span class="text-sm text-[#00FFAB]">85%</span>
+                        </div>
+                        <div class="stat-bar"><div class="stat-progress" style="width: 85%;"></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="glass-card p-8 rounded-3xl relative overflow-hidden group">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition">
+                    <i data-lucide="bar-chart-3" class="w-32 h-32"></i>
+                </div>
+                <h3 class="text-[#00FFAB] font-bold mb-4">Core Stack</h3>
+                <ul class="grid grid-cols-2 gap-4 text-sm">
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-[#00FFAB]"></i> Meta Business Suite</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-[#00FFAB]"></i> Google Analytics 4</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-[#00FFAB]"></i> TikTok Ads Manager</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-[#00FFAB]"></i> Pandas/Scikit-learn</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-[#00FFAB]"></i> SEMrush / SEO</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-[#00FFAB]"></i> Canva / Adobe Express</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-[#0F0F0F]">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold mb-4">Solutions That Scale</h2>
+                <p class="text-gray-500">From high-level strategy to automated execution.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-[#00FFAB]/40 transition group">
+                    <div class="w-12 h-12 bg-[#00FFAB]/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="trending-up" class="text-[#00FFAB]"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Performance Marketing</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Full-funnel campaign management focused on ROAS. I don't just buy ads; I optimize them using A/B testing and predictive modeling.
+                    </p>
+                </div>
+                <!-- Service 2 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-[#00FFAB]/40 transition group">
+                    <div class="w-12 h-12 bg-[#00FFAB]/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="users" class="text-[#00FFAB]"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Social Media Growth</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Content strategy that resonates. Building community-driven brands through short-form video and authentic storytelling.
+                    </p>
+                </div>
+                <!-- Service 3 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-[#00FFAB]/40 transition group">
+                    <div class="w-12 h-12 bg-[#00FFAB]/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="code-2" class="text-[#00FFAB]"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Marketing Analytics</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Custom Python dashboards for real-time tracking. Get deeper insights than standard dashboards can provide.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-extrabold mb-12">Case Studies</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <!-- Project 1 -->
+            <div class="group cursor-pointer">
+                <div class="relative rounded-3xl overflow-hidden mb-6 aspect-video bg-zinc-900 flex items-center justify-center border border-white/5">
+                    <div class="text-center p-8">
+                        <div class="text-4xl font-bold text-[#00FFAB] mb-2">+240%</div>
+                        <div class="text-sm uppercase tracking-widest font-semibold">Organic Reach Growth</div>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-8 opacity-0 group-hover:opacity-100 transition duration-500">
+                        <p class="text-sm font-medium">SaaS brand scaling via automated content pillars and influencer tech.</p>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">The Fintech Growth Sprint</h3>
+                <p class="text-[#00FFAB] text-sm font-bold uppercase tracking-wider">Strategy • SEO • Paid Ads</p>
+            </div>
+            <!-- Project 2 -->
+            <div class="group cursor-pointer">
+                <div class="relative rounded-3xl overflow-hidden mb-6 aspect-video bg-zinc-900 flex items-center justify-center border border-white/5">
+                    <div class="text-center p-8">
+                        <div class="text-4xl font-bold text-[#00FFAB] mb-2">3.2k</div>
+                        <div class="text-sm uppercase tracking-widest font-semibold">Leads Generated / Month</div>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-8 opacity-0 group-hover:opacity-100 transition duration-500">
+                        <p class="text-sm font-medium">Healthcare startup using predictive lead scoring to lower CPA by 40%.</p>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Automated Lead Engine</h3>
+                <p class="text-[#00FFAB] text-sm font-bold uppercase tracking-wider">Analytics • Meta Ads • Python</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 md:px-12 bg-zinc-950">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-4xl font-extrabold mb-8">Ready to Scale?</h2>
+            <p class="text-gray-400 mb-12">Whether you need a data-driven strategy or a full social media takeover, let's chat about your ROI.</p>
+            
+            <form class="space-y-6 text-left" onsubmit="event.preventDefault(); alert('Message sent! I will get back to you soon.');">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Full Name" class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:border-[#00FFAB] outline-none transition" required>
+                    <input type="email" placeholder="Email Address" class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:border-[#00FFAB] outline-none transition" required>
+                </div>
+                <select class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:border-[#00FFAB] outline-none transition appearance-none">
+                    <option class="bg-zinc-900">Social Media Management</option>
+                    <option class="bg-zinc-900">Paid Ad Strategy (Meta/Google)</option>
+                    <option class="bg-zinc-900">Marketing Analytics / Dashboards</option>
+                    <option class="bg-zinc-900">SEO Audit</option>
+                </select>
+                <textarea rows="4" placeholder="How can I help you grow?" class="w-full bg-white/5 border border-white/10 rounded-xl px-6 py-4 focus:border-[#00FFAB] outline-none transition" required></textarea>
+                <button type="submit" class="w-full bg-[#00FFAB] text-black font-bold py-5 rounded-xl glow-button uppercase tracking-widest">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/5 text-center text-gray-500 text-sm">
+        <div class="flex justify-center space-x-6 mb-6">
+            <a href="#" class="hover:text-white transition">LinkedIn</a>
+            <a href="#" class="hover:text-white transition">X (Twitter)</a>
+            <a href="#" class="hover:text-white transition">Instagram</a>
+            <a href="#" class="hover:text-white transition">GitHub</a>
+        </div>
+        &copy; 2026 Marketing Portfolio. Built with precision and code.
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Reveal animations on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Special case for bars
+                    const progressBars = entry.target.querySelectorAll('.stat-progress');
+                    progressBars.forEach(bar => {
+                        const targetWidth = bar.style.width;
+                        bar.style.width = '0%';
+                        setTimeout(() => bar.style.width = targetWidth, 100);
+                    });
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
